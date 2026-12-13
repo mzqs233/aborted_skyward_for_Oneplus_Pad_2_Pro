@@ -119,7 +119,7 @@ waits to be merged, super and the logical partitions in it are not flashed.
 
 | Device | Codename | Tested system version |
 | --- | --- | --- |
-| OnePlus Pad 2 Pro | `ossi` | OPD2413_17.0.0.103(CN01) (Android 17) |
+| OnePlus Pad 2 Pro | `erhai` | OPD2413_17.0.0.103(CN01) (Android 17) |
 
 ### 🚧 Under construction
 
